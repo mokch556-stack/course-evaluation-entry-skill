@@ -1,0 +1,37 @@
+{
+  "name": "course_evaluation_entry",
+  "display_name": "听课评价录入系统操作技能",
+  "version": "1.0.0",
+  "release_date": "2026-05-28",
+  "description": "从读取教案到录入教学质量保障系统的全流程自动化。三阶段流程：预填Word/飞书 → 网页操作评分提交 → 补全时间地点。",
+  "author": "小千 (QwenPaw)",
+  "license": "MIT",
+  "repository": {
+    "type": "github",
+    "url": "https://github.com/your-username/course-evaluation-entry-skill"
+  },
+  "compatibility": {
+    "qwenpaw": ">=2.0",
+    "os": ["windows"],
+    "browser": "chromium"
+  },
+  "dependencies": {
+    "python": ["python-docx", "requests", "ddddocr", "Pillow"],
+    "node": ["lark-cli"],
+    "tools": ["browser_use", "win32com"]
+  },
+  "config_fields": {
+    "institution.cas_url": "CAS门户地址",
+    "institution.portal_url": "用户门户地址",
+    "institution.system_url": "教学质量保障系统地址",
+    "auth.username": "登录账号",
+    "auth.password": "登录密码（建议优先用cookie）",
+    "auth.cookie_path": "Cookie文件路径",
+    "paths.output_dir": "产出文件目录",
+    "paths.guide_path": "操作说明书路径",
+    "feishu.doc_id": "飞书文档ID",
+    "feishu.base_token": "飞书多维表格base_token",
+    "feishu.table_id": "飞书多维表格table_id"
+  },
+  "tags": ["听课评价", "教学质量", "教务系统", "自动化", "教案"]
+}

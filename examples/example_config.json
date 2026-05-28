@@ -1,0 +1,40 @@
+{
+  "_说明": "示例配置 — 齐齐哈尔工程学院（已预填，可直接使用）",
+  "_版本": "v4.2 听课评价录入技能",
+  "_注意事项": {
+    "密码": "此文件不保存密码，使用 login_cookies.json 自动登录",
+    "cookie": "首次运行需手动登录一次生成cookie，后续全自动"
+  },
+
+  "institution": {
+    "name": "齐齐哈尔工程学院",
+    "cas_url": "http://tysf.qqhrit.com:20261/cas/login",
+    "portal_url": "http://mhpt.qqhrit.com:20264/personal-center",
+    "system_url": "http://219.147.198.120:50580/dashboard"
+  },
+
+  "auth": {
+    "method": "cookie",  "username": "2024168",
+    "password": "",
+    "cookie_path": "E:\\qwenpaw生成\\login_cookies.json"
+  },
+
+  "paths": {
+    "output_dir": "E:\\qwenpaw生成",
+    "guide_path": "E:\\qwenpaw生成\\听课评价\\说明书\\听课评价_通用操作说明书_v4.2.md"
+  },
+
+  "evaluation": {
+    "teacher_name": "刘玉洁",
+    "course_name": "网络营销基础与实践",
+    "class_name": "计科241",
+    "week": ""
+  },
+
+  "feishu": {
+    "enabled": true,
+    "doc_id": "CGgSdxK6houTaWxMykccfxMQnDg",
+    "base_token": "LfUkbUM0xazDyDs9Z3Tc86rqnNh",
+    "table_id": "tbl5by6LKzbSmVFR"
+  }
+}

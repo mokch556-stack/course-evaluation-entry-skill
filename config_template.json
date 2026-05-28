@@ -1,0 +1,39 @@
+{
+  "_说明": "复制此文件为 config.json，填入你的学校/系统信息",
+  "_版本": "v4.2 听课评价录入技能",
+
+  "institution": {
+    "name": "你的学校名称",
+    "cas_url": "http://your-cas-server:port/cas/login",
+    "portal_url": "http://your-portal:port/personal-center",
+    "system_url": "http://your-system:port/dashboard"
+  },
+
+  "auth": {
+    "_method": "推荐优先使用cookie（一次手动登录后导出），密码为备选",
+    "username": "YOUR_USERNAME",
+    "password": "YOUR_PASSWORD",
+    "cookie_path": "/path/to/login_cookies.json"
+  },
+
+  "paths": {
+    "output_dir": "/path/to/output/directory",
+    "guide_path": "/path/to/guide_v4.2.md"
+  },
+
+  "evaluation": {
+    "_说明": "每次任务的必填字段",
+    "teacher_name": "教师姓名",
+    "course_name": "课程名称",
+    "class_name": "班级名称",
+    "week": "第X周"
+  },
+
+  "feishu": {
+    "_说明": "飞书文档集成（可选）",
+    "enabled": false,
+    "doc_id": "",
+    "base_token": "",
+    "table_id": ""
+  }
+}
