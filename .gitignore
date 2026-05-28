@@ -1,0 +1,10 @@
+# 配置文件含个人信息，不提交
+config.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 操作系统
+Thumbs.db
+.DS_Store
