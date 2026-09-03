@@ -1,5 +1,5 @@
-# 配置文件含个人信息，不提交
-config.json
+# 配置文件含个人信息，不提交（仅根目录；.cicd/config.json 为 CI 配置需入库）
+/config.json
 
 # Python 缓存
 __pycache__/

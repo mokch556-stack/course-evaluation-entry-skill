@@ -1,0 +1,7 @@
+{
+  "name": "course-evaluation-entry-skill",
+  "required_files": [
+    "SKILL.md",
+    "skill.json"
+  ]
+}
