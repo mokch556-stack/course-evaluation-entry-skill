@@ -1,4 +1,4 @@
-# 听课评价录入 — QwenPaw 技能包
+# 听课评价录入 — QwenPaw 技能包（course-evaluation-entry-skill）v1.0.0
 
 > 让 AI agent 帮你自动完成：读教案 → 写评价 → 登录教务系统 → 填评分 → 提交 → 出 Word 文档
 
